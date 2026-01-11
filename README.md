@@ -8,8 +8,6 @@
   
   More info can be found on my homepage: http://www.platelayer.com/dual-player-reaction-game.aspx
 
-  The software can be found here: https://github.com/reaction_time_game_led
-
   Connections / Pinout:
   - Left NeoPixel strip  (16 LEDs): Pin 4
   - Right NeoPixel strip (16 LEDs): Pin 5
